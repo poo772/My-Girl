@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Happy Girlfriend Day ✨</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone" id="phone">
+
+  <!--
+    GANTI FILE MUSIK:
+    Taruh file musikmu di folder yang sama dengan index.html,
+    lalu ganti "music.mp3" di bawah ini sesuai nama filenya.
+    Musik akan otomatis diputar saat amplop/surat dibuka pengguna.
+  -->
+  <audio id="bgm" src="music.mp3" loop preload="auto"></audio>
+
+  <div class="track" id="track">
+
+    <!-- 1. COVER -->
+    <section class="slide" id="cover" onclick="openEnvelope()">
+      <div class="blob" style="width:170px; height:170px; top:-40px; right:-50px; background:var(--gold);"></div>
+      <div class="blob" style="width:140px; height:140px; bottom:-30px; left:-40px; background:var(--rose); opacity:0.35; animation-delay:2s;"></div>
+      <div class="doodle heart-drift" style="--r:-8deg; top:14%; left:10%; font-size:22px;">✨</div>
+      <div class="doodle heart-drift" style="--r:8deg; top:20%; right:10%; font-size:20px;">💎</div>
+      <div class="doodle heart-drift" style="--r:4deg; bottom:18%; left:14%; font-size:20px;">💌</div>
+      <div class="envelope-wrap">
+        <div class="envelope">
+          <div class="env-body"></div>
+          <div class="env-flap"></div>
+          <div class="seal">♡</div>
+        </div>
+      </div>
+      <div class="cover-title">Untuk mbull,</div>
+      <div class="cover-sub">sepucuk surat kecil</div>
+      <div class="tap-hint">— ketuk amplop untuk membuka —</div>
+    </section>
+
+    <!-- 2. TITLE -->
+    <section class="slide" id="title-page">
+      <div class="blob" style="width:150px; height:150px; top:8%; left:-60px; background:var(--rose); opacity:0.25;"></div>
+      <div class="blob" style="width:120px; height:120px; bottom:15%; right:-40px; background:var(--gold); opacity:0.4; animation-delay:3s;"></div>
+      <div class="stamp">1 AGUSTUS</div>
+      <div class="big-title">Happy<br>Girlfriend Day</div>
+      <div class="date-badge">01 . 08 . 2026</div>
+      <div class="name-line">
+        untuk pacarku yang paling lucu,<br>
+        <span class="name-input" id="gfName">Chintia Ayu Safitri</span>
+      </div>
+      <button class="nav-btn prev" onclick="goTo(0)">←</button>
+      <button class="nav-btn" onclick="goTo(2)">→</button>
+    </section>
+
+    <!-- 3. PHOTOS -->
+    <section class="slide" id="photos">
+      <div class="blob" style="width:160px; height:160px; top:-30px; right:-50px; background:var(--rose); opacity:0.2;"></div>
+      <div class="section-heading">Memory</div>
+      <div class="section-caption">foto-foto lucuu kamuu</div>
+      <div class="polaroid-grid" id="polaroidGrid">
+        <div class="polaroid">
+          <div class="tape"></div>
+          <div class="polaroid-img" style="background-image:url('foto1.jpg');"></div>
+          <div class="polaroid-cap">Love 💙</div>
+        </div>
+        <div class="polaroid">
+          <div class="tape"></div>
+          <div class="polaroid-img" style="background-image:url('foto2.jpg');"></div>
+          <div class="polaroid-cap">Love 💙</div>
+        </div>
+        <div class="polaroid">
+          <div class="tape"></div>
+          <div class="polaroid-img" style="background-image:url('foto3.jpg');"></div>
+          <div class="polaroid-cap">Love 💙</div>
+        </div>
+        <div class="polaroid">
+          <div class="tape"></div>
+          <div class="polaroid-img" style="background-image:url('foto4.jpg');"></div>
+          <div class="polaroid-cap">Love 💙</div>
+        </div>
+      </div>
+      <button class="nav-btn prev" onclick="goTo(1)">←</button>
+      <button class="nav-btn" onclick="goTo(3)">→</button>
+    </section>
+
+    <!-- 4. REASONS -->
+    <section class="slide" id="reasons">
+      <div class="blob" style="width:140px; height:140px; bottom:-30px; left:-50px; background:var(--gold); opacity:0.3;"></div>
+      <div class="section-heading">Alasan Aku Sayang Kamu</div>
+      <div class="section-caption">yang buat aku makin sayang kamu</div>
+      <div class="notes-stack" id="notesStack">
+        <div class="sticky"><span class="sticky-num">1.</span>Karena kamu selalu jadi tempat pulang paling nyaman.</div>
+        <div class="sticky"><span class="sticky-num">2.</span>Kamu cantik (pastinya dan selalu cantik).</div>
+        <div class="sticky"><span class="sticky-num">3.</span>Kamu lucuuu, maniss, anaakk kiciiikk suka tantrum.</div>
+        <div class="sticky"><span class="sticky-num">4.</span>Tiap sama kamu rasanya suasana jadi lebih ceria lebih berwarna, makasih ya udah nemenin aku sampe sekarang.</div>
+      </div>
+      <button class="nav-btn prev" onclick="goTo(2)">←</button>
+      <button class="nav-btn" onclick="goTo(4)">→</button>
+    </section>
+
+    <!-- 5. VIDEO -->
+    <section class="slide" id="video-page">
+      <div class="blob" style="width:150px; height:150px; top:-30px; left:-50px; background:var(--rose); opacity:0.25;"></div>
+      <div class="blob" style="width:120px; height:120px; bottom:-20px; right:-40px; background:var(--gold); opacity:0.35; animation-delay:1.5s;"></div>
+      <div class="section-heading">Si Cantik</div>
+      <div class="section-caption">cantiikk bangeett nyaakk cewee akuuu</div>
+      <div class="video-frame">
+        <!--
+          GANTI FILE VIDEO:
+          Taruh file videomu (vertikal/portrait) di folder yang sama dengan index.html,
+          lalu ganti "video.mp4" di bawah ini sesuai nama filenya.
+        -->
+        <video id="ourVideo" src="video.mp4" muted loop playsinline></video>
+      </div>
+      <div class="video-caption">pabrik gula katanya mau tutup gara² liat senyum manis kamu</div>
+      <button class="nav-btn prev" onclick="goTo(3)">←</button>
+      <button class="nav-btn" onclick="goTo(5)">→</button>
+    </section>
+
+    <!-- 6. LETTER -->
+    <section class="slide" id="letter">
+      <div class="love-fall-wrap" id="loveFallWrap"></div>
+      <div class="section-heading">Sepucuk Surat</div>
+      <div class="section-caption">sedikit kata yang mau aku ucapin</div>
+      <div class="letter-card">
+        <div class="letter-text" id="letterText">Happy Girlfriend Day, sayaang.
+
+Happy Girlfriend Day, sayang! 🤍✨
+
+Hari ini kan hari pacar yakk, jadi aku mau ngomong sesuatu... Makasih ya udah pinter banget buat aku makin sayang dan jatuh cinta berkali-kali tiap hari (azeek, tapi ini asli sih). Walaupun kadang kamu suka ngambek, suka marah, atau kelakuannya diluar nurul (kadang pengen ku telan anak ini), tapi jujur dari lubuk hati yang paliingg dalaamm aku gak pernah bosen sama sekali sama kamu.
+
+
+Makasih juga udah mau sabar buat ngadepin aku yang pekak agak boudeg ini. Maaf kalo aku sering "ha?" "apa?kenapa?" hehe 😁, maaf ya kalo aku sering buat kamu kesel. Pokoknya stay cute, stay healthy, stay with me pastinya. Jangan lupa makan mbull, jangan sampai telat makan, aku gamau kalo kamu sampai sakit.
+
+
+I’m so lucky to have you. Love you to the moon and never coming back! 🤍💐</div>
+        <div class="letter-sign">— dari i, untuk mbull</div>
+      </div>
+      <button class="nav-btn prev" onclick="goTo(4)">←</button>
+      <button class="nav-btn" onclick="goTo(6)">→</button>
+    </section>
+
+    <!-- 7. CLOSING -->
+    <section class="slide" id="closing">
+      <div id="fallWrap"></div>
+      <div class="closing-title">Happy Girlfriend Day 🤍💐✨</div>
+      <div class="closing-sub">semoga kamu suka baca ini, sama kayak aku suka kamu.</div>
+      <button class="replay-btn" onclick="location.reload()">↻ Putar Ulang</button>
+      <div class="made-with">sederhana, ga mewah, aku cuma bisa ngucapin ini buat kamu. Love u mbull 💐🤍</div>
+      <button class="nav-btn prev" onclick="goTo(5)">←</button>
+    </section>
+
+  </div>
+
+  <div class="dots" id="dots"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
